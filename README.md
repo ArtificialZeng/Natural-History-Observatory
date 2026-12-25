@@ -2,6 +2,16 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Cherry flowering in Japan
+
+Three linked studies follow the same flowering season from first bloom to full bloom. Start with the [daily weather comparison](studies/CherryDailyWeather/README.md) to see how the choice of temperature data changed the estimate.
+
+| Question | Reported finding |
+|---|---|
+| [Do warm winters delay the first cherry blossoms?](studies/CherryFirstBloom/README.md) | At warm sites, first flowering averaged 2.09 days later after a warmer winter in pairs of years with similar February temperatures. Fukuoka went the other way. |
+| [Once the flowers open, how long until full bloom?](studies/CherryFullBloom/README.md) | A model using interpolated temperatures estimated a 22.73 percentage point lower probability of full bloom within seven days per 1°C warmer winter across 767 station-years. |
+| [Does the association survive a check against daily temperatures?](studies/CherryDailyWeather/README.md) | With observed daily temperatures, the estimate was 20.62 percentage points lower per 1°C across 634 station-years. The estimated change from interpolation was uncertain. |
+
 ## Specimens and species descriptions
 
 One study connects two museum research notes. The dates span collection, accession and publication. The evidence leaves the extinction date open.

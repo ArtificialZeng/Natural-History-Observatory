@@ -2,6 +2,16 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 日本樱花花期
+
+三项关联研究从始花追踪到盛花。先看[实测日温对照](studies/CherryDailyWeather/README.zh-CN.md)，了解气温资料的选择怎样影响估计。
+
+| 问题 | 报告结果 |
+|---|---|
+| [暖冬之后，樱花会更晚开吗？](studies/CherryFirstBloom/README.zh-CN.md) | 按同站二月气温相近的年份配对，暖区暖冬后平均晚开 2.09 天，福冈方向相反。 |
+| [樱花开了，离盛花还有几天？](studies/CherryFullBloom/README.zh-CN.md) | 在 767 个站年中，控制插值气温后，冬温每高 1°C，七天内盛花的估计概率低 22.73 个百分点。 |
+| [换成实测日温，暖冬和盛花推迟的关联还在吗？](studies/CherryDailyWeather/README.zh-CN.md) | 在 634 个有实测日温的站年中，冬温每高 1°C，七天内盛花的估计概率低 20.62 个百分点。两种测温方法的估计差异仍不确定。 |
+
 ## 标本与物种描述
 
 两条馆藏研究记录归入同一专题。这里区分采集、入藏和正式发表的时间，材料尚不能确定物种灭绝日期。
