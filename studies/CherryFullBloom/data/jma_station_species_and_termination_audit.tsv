@@ -1,0 +1,103 @@
+station_jp	active_2021_reform	alt_species_note	target_cultivar	first_obs_year	last_obs_year	n_open_1953_2025	n_full_1953_2025	n_open_no_full	n_no_open_with_full	normal_open_mmdd	normal_full_mmdd	audit_classification	b05_sample_tier
+稚内	1	えぞやまざくら	えぞやまざくら	1953	2025	66	64	2	0	05-13	05-16	EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+留萌	0	えぞやまざくら	えぞやまざくら	1953	2008	53	53	0	0			EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+旭川	1	えぞやまざくら	えぞやまざくら	1953	2025	73	73	0	0	05-04	05-07	EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+網走	1	えぞやまざくら	えぞやまざくら	1953	2025	68	64	4	0	05-10	05-13	EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+札幌	1		Somei-yoshino (そめいよしの)	1953	2025	72	72	0	0	05-01	05-06	PURE_SOMEI_ACTIVE	Tier1_Discovery_Cold
+岩見沢	0	えぞやまざくら	えぞやまざくら	1953	2006	54	52	2	0			EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+帯広	1	えぞやまざくら	えぞやまざくら	1953	2025	73	73	0	0	05-02	05-05	EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+釧路	1	えぞやまざくら	えぞやまざくら	1954	2025	54	71	0	17	05-16	05-19	EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+根室	0	ちしまざくら	ちしまざくら	1960	2010	50	50	0	0			EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+室蘭	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	05-04	05-09	PURE_SOMEI_ACTIVE	Archive_Unselected
+浦河	0	えぞやまざくら	えぞやまざくら	1953	2009	57	57	0	0			EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+江差	0		Somei-yoshino (そめいよしの)	1953	2007	54	54	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+函館	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	04-28	05-02	PURE_SOMEI_ACTIVE	Tier2_HoldoutA_Cold
+倶知安	0	（注）	Species-Switch (<=1994 Ezoyamazakura -> 1995-2006 Somei-yoshino)	1953	2006	53	51	2	0			EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+紋別	0	えぞやまざくら	えぞやまざくら	1956	2007	52	52	0	0			EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+広尾	0	えぞやまざくら	えぞやまざくら	1958	1998	41	41	0	0			EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+新庄	0		Somei-yoshino (そめいよしの)	1958	1997	40	40	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+青森	1		Somei-yoshino (そめいよしの)	1956	2025	70	70	0	0	04-22	04-26	PURE_SOMEI_ACTIVE	Tier1_Discovery_Cold
+八戸	0		Somei-yoshino (そめいよしの)	1953	2007	55	55	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+秋田	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	04-17	04-22	PURE_SOMEI_ACTIVE	Tier2_HoldoutA_Cold
+盛岡	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	04-18	04-24	PURE_SOMEI_ACTIVE	Tier2_HoldoutA_Cold
+宮古	0		Somei-yoshino (そめいよしの)	1953	2007	55	55	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+酒田	0		Somei-yoshino (そめいよしの)	1953	2009	57	57	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+山形	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	04-13	04-18	PURE_SOMEI_ACTIVE	Tier3_NewHoldoutB_Cold
+仙台	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	04-08	04-13	PURE_SOMEI_ACTIVE	Tier1_Discovery_Cold
+福島	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	04-07	04-11	PURE_SOMEI_ACTIVE	Archive_Unselected
+白河	0		Somei-yoshino (そめいよしの)	1953	1997	45	45	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+小名浜	0		Somei-yoshino (そめいよしの)	1953	2008	56	56	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+輪島	0		Somei-yoshino (そめいよしの)	1953	2010	58	58	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+相川	0		Somei-yoshino (そめいよしの)	1953	2007	55	55	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+新潟	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	04-08	04-13	PURE_SOMEI_ACTIVE	Tier2_HoldoutA_Cold
+金沢	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	04-03	04-08	PURE_SOMEI_ACTIVE	Tier3_NewHoldoutB_Cold
+富山	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	04-03	04-08	PURE_SOMEI_ACTIVE	Archive_Unselected
+長野	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	04-11	04-16	PURE_SOMEI_ACTIVE	Tier1_Discovery_Cold
+高田	0		Somei-yoshino (そめいよしの)	1953	2007	55	55	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+宇都宮	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-30	04-06	PURE_SOMEI_ACTIVE	Archive_Unselected
+福井	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	04-01	04-07	PURE_SOMEI_ACTIVE	Archive_Unselected
+高山	0		Somei-yoshino (そめいよしの)	1953	2005	53	53	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+松本	0		Somei-yoshino (そめいよしの)	1953	2007	55	55	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+前橋	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-29	04-05	PURE_SOMEI_ACTIVE	Archive_Unselected
+熊谷	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-27	04-03	PURE_SOMEI_ACTIVE	Archive_Unselected
+水戸	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-30	04-06	PURE_SOMEI_ACTIVE	Archive_Unselected
+敦賀	0		Somei-yoshino (そめいよしの)	1953	2005	53	53	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+岐阜	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-25	04-02	PURE_SOMEI_ACTIVE	Archive_Unselected
+名古屋	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-24	04-02	PURE_SOMEI_ACTIVE	Archive_Unselected
+飯田	0		Somei-yoshino (そめいよしの)	1953	2006	54	54	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+甲府	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-25	04-02	PURE_SOMEI_ACTIVE	Archive_Unselected
+銚子	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-30	04-06	PURE_SOMEI_ACTIVE	Archive_Unselected
+津	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-29	04-03	PURE_SOMEI_ACTIVE	Archive_Unselected
+浜松	0		Somei-yoshino (そめいよしの)	1953	2005	53	52	1	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+静岡	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-24	04-02	PURE_SOMEI_ACTIVE	Tier1_Discovery_Warm
+東京	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-24	03-31	PURE_SOMEI_ACTIVE	Archive_Unselected
+尾鷲	0		Somei-yoshino (そめいよしの)	1953	2007	55	55	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+横浜	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-25	04-01	PURE_SOMEI_ACTIVE	Archive_Unselected
+館山	0		Somei-yoshino (そめいよしの)	1969	2006	38	38	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+大島	0		Somei-yoshino (そめいよしの)	1953	2009	52	47	5	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+三宅島	0		Somei-yoshino (そめいよしの)	1965	2000	35	34	1	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+八丈島	0		Somei-yoshino (そめいよしの)	1953	2009	57	56	1	0			PURE_SOMEI_TERMINATED	Tier3_NewHoldoutB_WarmEdge_Terminated2010
+西郷	0		Somei-yoshino (そめいよしの)	1953	2008	56	56	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+松江	1		Somei-yoshino (そめいよしの)	1953	2025	73	67	6	0	03-29	04-05	PURE_SOMEI_ACTIVE	Archive_Unselected
+米子	0		Somei-yoshino (そめいよしの)	1954	2008	55	55	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+鳥取	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-29	04-05	PURE_SOMEI_ACTIVE	Archive_Unselected
+豊岡	0		Somei-yoshino (そめいよしの)	1953	2007	55	55	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+舞鶴	0		Somei-yoshino (そめいよしの)	1953	2013	61	60	1	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+浜田	0		Somei-yoshino (そめいよしの)	1953	2007	55	55	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+京都	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-26	04-04	PURE_SOMEI_ACTIVE	Archive_Unselected
+彦根	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	04-01	04-08	PURE_SOMEI_ACTIVE	Archive_Unselected
+広島	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-25	04-03	PURE_SOMEI_ACTIVE	Tier3_NewHoldoutB_Warm
+岡山	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-28	04-04	PURE_SOMEI_ACTIVE	Archive_Unselected
+神戸	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-27	04-05	PURE_SOMEI_ACTIVE	Archive_Unselected
+大阪	1		Somei-yoshino (そめいよしの)	1953	2025	73	65	8	0	03-27	04-04	PURE_SOMEI_ACTIVE	Archive_Unselected
+洲本	0		Somei-yoshino (そめいよしの)	1953	2002	50	49	1	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+和歌山	1		Somei-yoshino (そめいよしの)	1953	2025	73	71	2	0	03-24	04-03	PURE_SOMEI_ACTIVE	Tier3_NewHoldoutB_Warm
+潮岬	0		Somei-yoshino (そめいよしの)	1958	2009	51	50	1	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+奈良	1		Somei-yoshino (そめいよしの)	1954	2025	72	72	0	0	03-28	04-04	PURE_SOMEI_ACTIVE	Archive_Unselected
+松山	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-24	04-03	PURE_SOMEI_ACTIVE	Tier2_HoldoutA_Warm
+高松	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-27	04-04	PURE_SOMEI_ACTIVE	Tier3_NewHoldoutB_Warm
+宇和島	0		Somei-yoshino (そめいよしの)	1967	2005	39	39	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+高知	1		Somei-yoshino (そめいよしの)	1954	2025	72	69	3	0	03-22	03-30	PURE_SOMEI_ACTIVE	Tier1_Discovery_Warm
+徳島	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-28	04-04	PURE_SOMEI_ACTIVE	Archive_Unselected
+下関	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-26	04-04	PURE_SOMEI_ACTIVE	Archive_Unselected
+厳原	0		Somei-yoshino (そめいよしの)	1953	2009	57	57	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+福岡	1		Somei-yoshino (そめいよしの)	1953	2025	73	72	1	0	03-22	03-31	PURE_SOMEI_ACTIVE	Tier1_Discovery_Warm
+佐賀	1		Somei-yoshino (そめいよしの)	1953	2025	73	72	1	0	03-24	04-02	PURE_SOMEI_ACTIVE	Archive_Unselected
+大分	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-24	04-04	PURE_SOMEI_ACTIVE	Tier3_NewHoldoutB_Warm
+福江	0		Somei-yoshino (そめいよしの)	1953	2009	57	57	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+長崎	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-23	04-02	PURE_SOMEI_ACTIVE	Tier2_HoldoutA_Warm
+熊本	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-22	04-01	PURE_SOMEI_ACTIVE	Tier2_HoldoutA_Warm
+延岡	0		Somei-yoshino (そめいよしの)	1962	1999	37	33	4	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+鹿児島	1		Somei-yoshino (そめいよしの)	1953	2025	73	73	0	0	03-26	04-05	PURE_SOMEI_ACTIVE	Tier1_Discovery_Warm
+宮崎	1		Somei-yoshino (そめいよしの)	1953	2025	55	73	0	18	03-23	04-02	PURE_SOMEI_ACTIVE	Tier2_HoldoutA_Warm
+屋久島	0		Somei-yoshino (そめいよしの)	1991	1991	1	1	0	0			PURE_SOMEI_TERMINATED	Archive_Unselected
+種子島	0		Somei-yoshino (そめいよしの)	1953	2007	50	39	12	1			PURE_SOMEI_TERMINATED	Tier3_NewHoldoutB_WarmEdge_Terminated2008
+名瀬	1	ひかんざくら	ひかんざくら	1953	2025	61	56	5	0	01-20	02-02	EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+与那国島	0	ひかんざくら	ひかんざくら	1992	2008	17	16	1	0			EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+石垣島	1	ひかんざくら	ひかんざくら	1953	2025	70	56	15	1	01-18	02-10	EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+宮古島	1	ひかんざくら	ひかんざくら	1954	2025	54	50	9	5	01-17	02-09	EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+久米島	0	ひかんざくら	ひかんざくら	1962	2004	35	31	5	1			EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+那覇	1	ひかんざくら	ひかんざくら	1974	2025	52	48	4	0	01-16	02-04	EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+名護	0	ひかんざくら	ひかんざくら	1972	2002	31	23	8	0			EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+西表島	0	ひかんざくら	ひかんざくら	1955	2002	42	24	18	0			EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected
+南大東島	1	ひかんざくら	ひかんざくら	1971	2025	53	44	9	0	01-20	02-05	EXCLUDED_SPECIES_OR_SWITCH	Archive_Unselected

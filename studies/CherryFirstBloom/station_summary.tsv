@@ -1,0 +1,17 @@
+station_jp	station_en	zone	role	wmo_block_no	latitude_n	cultivar	normal_1991_2020_flower_mmdd	normal_1991_2020_dj_c	normal_1991_2020_ndj_c	normal_1991_2020_feb_c	n_obs_1953_2015	n_obs_2016_2025	n_missing_1953_2025	earliest_flower_year_mmdd_doy	latest_flower_year_mmdd_doy	m1_beta_feb_1953_2015	m1_beta_ndj_1953_2015	m1_se_ndj_1953_2015	m1_beta_feb_1953_2025	m1_beta_ndj_1953_2025	m1_se_ndj_1953_2025	delta_r2_within_1953_2025	matched_pairs_n	matched_pairs_mean_ddoy	matched_pairs_median_ddoy	matched_pairs_pos_pct
+鹿児島	Kagoshima	Warm	Discovery	47827	31.555	Somei-yoshino	03-26	9.74	11.87	9.86	63	10	0	2013:03-15(DOY74)	2017:04-05(DOY95)	-1.255	+1.768	0.499	-1.088	+1.677	0.495	+0.1359	78	+1.64	+1.5	53.8
+高知	Kochi	Warm	Discovery	47893	33.567	Somei-yoshino	03-22	7.74	9.89	7.81	62	10	1	2010:03-10(DOY69)	1957:04-02(DOY92)	-2.403	+1.653	0.598	-2.172	+1.698	0.566	+0.0854	79	+2.33	+2.0	63.3
+福岡	Fukuoka	Warm	Discovery	47807	33.582	Somei-yoshino	03-22	7.99	10.05	7.79	63	10	0	2021:03-12(DOY71)	1962:04-06(DOY96)	-3.004	+0.605	0.681	-2.726	+0.493	0.657	+0.0044	90	-0.60	+0.0	48.9
+静岡	Shizuoka	Warm	Discovery	47656	34.975	Somei-yoshino	03-24	8.06	10.13	7.70	63	10	0	2002:03-15(DOY74)	1984:04-06(DOY97)	-2.859	+1.881	0.743	-2.593	+2.332	0.690	+0.1076	63	+3.81	+4.0	68.3
+宮崎	Miyazaki	Warm	SpatialHoldout	47830	31.938	Somei-yoshino	03-23	8.75	10.75	9.05	45	10	18	2013:03-13(DOY72)	1988:04-02(DOY93)	-1.687	+2.642	0.708	-1.517	+2.552	0.667	+0.2069	52	+4.25	+3.0	75.0
+熊本	Kumamoto	Warm	SpatialHoldout	47819	32.813	Somei-yoshino	03-22	6.97	9.16	7.35	63	10	0	1997:03-15(DOY74)	1962:04-02(DOY92)	-2.025	+1.325	0.566	-1.734	+1.338	0.540	+0.0619	89	+1.48	+2.0	57.3
+長崎	Nagasaki	Warm	SpatialHoldout	47817	32.733	Somei-yoshino	03-23	8.31	10.39	8.12	63	10	0	2021:03-14(DOY73)	1988:04-01(DOY92)	-2.129	+2.370	0.579	-1.978	+2.240	0.567	+0.1420	67	+3.61	+4.0	74.6
+松山	Matsuyama	Warm	SpatialHoldout	47887	33.843	Somei-yoshino	03-24	7.37	9.44	6.81	63	10	0	2010:03-14(DOY73)	1957:04-06(DOY96)	-2.883	+1.277	0.647	-2.639	+1.111	0.644	+0.0250	67	+1.91	+1.0	53.7
+札幌	Sapporo	Cold	Discovery	47412	43.060	Somei-yoshino	05-01	-2.03	0.38	-2.73	62	10	1	2023:04-15(DOY105)	1980:05-14(DOY135)	-1.286	+0.018	0.616	-1.633	-0.617	0.682	+0.0095	84	-1.65	-2.0	40.5
+青森	Aomori	Cold	Discovery	47575	40.822	Somei-yoshino	04-22	0.28	2.59	-0.40	60	10	3	2023:04-07(DOY97)	1984:05-11(DOY132)	-2.658	-0.449	0.640	-2.816	-0.917	0.700	+0.0141	62	-3.44	-4.0	32.3
+仙台	Sendai	Cold	Discovery	47590	38.262	Somei-yoshino	04-08	3.27	5.44	2.43	63	10	0	2023:03-26(DOY85)	1984:04-28(DOY119)	-2.786	-0.501	0.562	-3.027	-0.859	0.606	+0.0136	85	-1.82	-1.0	40.0
+長野	Nagano	Cold	Discovery	47610	36.662	Somei-yoshino	04-11	0.96	3.29	0.36	63	10	0	2023:03-28(DOY87)	1984:04-26(DOY117)	-2.107	-0.521	0.623	-2.212	-0.931	0.648	+0.0173	78	-2.65	-3.0	34.6
+函館	Hakodate	Cold	SpatialHoldout	47430	41.817	Somei-yoshino	04-28	-1.18	1.22	-1.76	63	10	0	2023:04-14(DOY104)	1984:05-23(DOY144)	-2.149	-0.670	0.666	-2.314	-1.140	0.700	+0.0237	86	-4.19	-5.0	22.1
+秋田	Akita	Cold	SpatialHoldout	47582	39.717	Somei-yoshino	04-17	1.65	3.86	0.83	63	10	0	2021:04-04(DOY94)	1984:04-30(DOY121)	-2.567	+0.177	0.627	-2.742	-0.246	0.650	+0.0012	66	-1.42	-1.0	34.8
+盛岡	Morioka	Cold	SpatialHoldout	47584	39.698	Somei-yoshino	04-18	-0.33	1.87	-0.91	63	10	0	2023:04-03(DOY93)	1984:05-06(DOY127)	-2.152	-0.892	0.688	-2.248	-1.235	0.704	+0.0284	68	-3.18	-3.0	26.5
+新潟	Niigata	Cold	SpatialHoldout	47604	37.893	Somei-yoshino	04-08	4.28	6.44	3.13	63	10	0	2023:03-27(DOY86)	1984:04-26(DOY117)	-2.916	-0.257	0.540	-3.001	-0.259	0.582	+0.0014	73	-0.45	+0.0	47.9

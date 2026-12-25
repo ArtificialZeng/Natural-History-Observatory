@@ -1,0 +1,10 @@
+case_category	station_jp	station_en	block_no	year	open_mmdd	full_mmdd	interval_days	A7	T_NDJ_c	T_NDJ_station_anom_c	T_post7_spline_c	T_post7_ghcn_tavg_c	T_post7_daily_station_anom_c	err_spline_minus_daily_c	min_day_tavg_c	cold_days_lt10
+Counterexample_WarmWinter_FastBloom	高知	Kochi	47893	2008	03-24	03-28	4	1	10.400	+0.915	13.287	12.257	-0.245	+1.030	10.9	0
+Counterexample_ColdWinter_MildPost7_SlowBloom	宮崎	Miyazaki	47830	2013	03-13	03-22	9	0	9.433	-1.008	13.723	14.443	+0.832	-0.720	8.8	1
+Counterexample_ColdWinter_MildPost7_SlowBloom	長崎	Nagasaki	47817	1982	03-19	03-28	9	0	9.033	-0.979	11.969	12.457	+0.042	-0.488	8.2	1
+Counterexample_ColdWinter_MildPost7_SlowBloom	松山	Matsuyama	47887	1963	04-01	04-15	14	0	7.600	-1.458	11.775	14.143	+2.332	-2.368	8.8	1
+Counterexample_ColdWinter_MildPost7_SlowBloom	松山	Matsuyama	47887	2013	03-17	03-27	10	0	8.067	-0.991	11.541	12.729	+0.918	-1.188	8.3	1
+SplineArtifactCase_WarmWinter_HiddenHanabieColdSnap	福岡	Fukuoka	47807	1998	03-19	04-03	15	0	10.333	+0.770	12.218	9.557	-2.488	+2.661	6.1	4
+SplineArtifactCase_WarmWinter_HiddenHanabieColdSnap	宮崎	Miyazaki	47830	2016	03-24	04-05	12	0	12.133	+1.692	14.148	11.800	-1.811	+2.348	9.4	1
+SplineArtifactCase_WarmWinter_HiddenHanabieColdSnap	熊本	Kumamoto	47819	2016	03-22	04-02	11	0	10.533	+1.832	13.111	10.329	-1.908	+2.782	8.1	2
+SplineArtifactCase_WarmWinter_HiddenHanabieColdSnap	広島	Hiroshima	47765	2017	03-27	04-07	11	0	9.167	+0.967	11.921	9.643	-1.503	+2.278	6.1	4
