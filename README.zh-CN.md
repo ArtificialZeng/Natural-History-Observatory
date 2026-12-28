@@ -2,6 +2,16 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 公开数据研究记录
+
+**1 个专题 · 2 条记录** · [总索引](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md#field-natural-history-observatory)
+
+| 专题 | 一项报告结果 | 记录 |
+|---|---|---|
+| [遗产地面积与原生林损失](studies/LandAndForests/README.zh-CN.md) | 两届新增的 11 处自然与混合遗产中，南苏丹一处占核心区面积约 94%，入选当届也进入濒危名录。 | [111](studies/LandAndForests/README.zh-CN.md#r111) · [151](studies/LandAndForests/README.zh-CN.md#r151) |
+
+这些记录由 Gemini（Carbon，High）依据公开资料整理，发布时未独立复算。部分记录使用同一批数据，或转述所引文献的研究结果。
+
 ## 日本樱花花期
 
 三项关联研究从始花追踪到盛花。先看[实测日温对照](studies/CherryDailyWeather/README.zh-CN.md)，了解气温资料的选择怎样影响估计。
