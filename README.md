@@ -2,6 +2,16 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Public data notes
+
+**1 study · 2 records** · [Research index](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-natural-history-observatory)
+
+| Study | One reported finding | Records |
+|---|---|---|
+| [Protected landscapes and primary forest loss](studies/LandAndForests/README.md) | One site in South Sudan accounted for about 94% of the core area of the 11 natural and mixed World Heritage sites inscribed in 2025 and 2026. It also entered the danger list at the same session. | [111](studies/LandAndForests/README.md#r111) · [151](studies/LandAndForests/README.md#r151) |
+
+Gemini (Carbon, High) analysed public sources for these notes. The figures have not been independently recalculated for publication. Some records revisit the same data or report results from the cited authors.
+
 ## Cherry flowering in Japan
 
 Three linked studies follow the same flowering season from first bloom to full bloom. Start with the [daily weather comparison](studies/CherryDailyWeather/README.md) to see how the choice of temperature data changed the estimate.
