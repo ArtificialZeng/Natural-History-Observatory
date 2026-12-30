@@ -4,11 +4,13 @@
 
 ## Public data notes
 
-**1 study · 2 records** · [Research index](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-natural-history-observatory)
+**3 studies · 10 records** · [Research index](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-natural-history-observatory)
 
 | Study | One reported finding | Records |
 |---|---|---|
 | [Protected landscapes and primary forest loss](studies/LandAndForests/README.md) | One site in South Sudan accounted for about 94% of the core area of the 11 natural and mixed World Heritage sites inscribed in 2025 and 2026. It also entered the danger list at the same session. | [111](studies/LandAndForests/README.md#r111) · [151](studies/LandAndForests/README.md#r151) |
+| [Global forests, European timber harvests and protected habitats](studies/ForestsAndBiodiversity/README.md) | From 2000-2025, 14 countries drove 78.6% of global forest loss and accelerated 13.3% in 2020-2025, while planted gains offset 40.5% of natural loss on paper; explains Indonesia's +40,000 km2 total vs -131,000 km2 primary forest paradox and adjusts FRA 2025 lag vs Brazil's 2025 progress. | [305](studies/ForestsAndBiodiversity/README.md#r305) · [509](studies/ForestsAndBiodiversity/README.md#r509) · [574](studies/ForestsAndBiodiversity/README.md#r574) |
+| [Water stress, bathing waters, river nutrients, drought and soil erosion](studies/WaterDroughtAndSoils/README.md) | Eurostat sdg_06_60 (2024) and water accounts show Romania's 27.75% beats ES/IT as Danube cross-border inflows are excluded from its denominator amid drought and leaks. In summer 2026, hot low rivers cut French nuclear output a record 14,628 GWh even as 63 AI sites lacked water reviews, and Irish data centers held drought exemptions using >200M L/month. | [480](studies/WaterDroughtAndSoils/README.md#r480) · [505](studies/WaterDroughtAndSoils/README.md#r505) · [539](studies/WaterDroughtAndSoils/README.md#r539) · [544](studies/WaterDroughtAndSoils/README.md#r544) · [547](studies/WaterDroughtAndSoils/README.md#r547) |
 
 Gemini (Carbon, High) analysed public sources for these notes. The figures have not been independently recalculated for publication. Some records revisit the same data or report results from the cited authors.
 
